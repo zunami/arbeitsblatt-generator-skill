@@ -11,7 +11,7 @@ Nicht behaupten, ein Ausdruck werde ausnahmslos nur in Deutschland oder Österre
 - Aufgabenanweisungen kurz und aktiv: „Rechne schriftlich“, „Trage in die Kästchen ein“, „Zeichne ein“, „Miss nach“, „Schreibe einen Antwortsatz“.
 - Im Rechenraster, Karopapier und bei Rasterfiguren **Kästchen** oder **Rasterkästchen**, nicht **Kacheln** verwenden. „Kacheln“ nur, wenn echte Plättchen/Fliesen oder ein ausdrücklich so benanntes Unterrichtsmaterial gemeint sind.
 - „Schriftliche Division“ und „schriftlich dividieren“ verwenden; Verfahren und Notation aus der Vorlage übernehmen.
-- „Rechter Winkel“; Kennzeichnung bei geometrischen Zeichnungen gemäß österreichischem Nutzerbeispiel: Viertelkreisbogen mit Punkt im Inneren.
+- „Rechter Winkel“; Kennzeichnung bei geometrischen Zeichnungen im vereinbarten österreichischen Darstellungsprofil: Viertelkreisbogen mit Punkt im Inneren.
 - „Malnehmen“, „geteilt durch“, „Plus“, „Minus“ dürfen in kindgerechten Erklärungen vorkommen; Fachbegriffe „Multiplikation“, „Division“, „Summe“, „Differenz“, „Produkt“, „Quotient“ passend zum Lernstand verwenden.
 - Beispiele für Sprachvarianten nur im richtigen Kontext: „Jänner“ statt „Januar“ bei österreichischen Kalenderbeispielen; „Sackerl“ nur in passender Alltagssituation, nicht als mathematischer Fachbegriff; „Schularbeit“ nicht automatisch mit „Klassenarbeit“ austauschen.
 - Keine rein deutschen Lehrwerksformulierungen oder Lehrplanstufen als österreichische Fakten ausgeben. Schulstufe und Schulart explizit unterscheiden.

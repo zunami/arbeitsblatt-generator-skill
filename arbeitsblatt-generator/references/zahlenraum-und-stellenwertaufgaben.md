@@ -14,9 +14,7 @@ entscheiden über Zahlenraum, Notation, Anzahl der Felder und Schwierigkeitsgrad
   weder gesicherte Diagnosen noch automatische Soll-Lösungen. Die gedruckte
   Aufgabe immer unabhängig loesen und mit dem mathematischen Soll vergleichen.
 - Bei einer angefragten Neubearbeitung keine Namen, Daten, Notizen, Korrekturzeichen,
-  Figuren oder ausgefuellten Lösungen der Vorlage reproduzieren. Der funktionale
-  Aufbau (Zahlenkette, Zeile, Zweispaltigkeit, Tabelle, Kästchenraster) darf
-  nachgeahmt werden; neue Zahlen und Texte generieren.
+  Figuren oder ausgefuellten Lösungen der Vorlage reproduzieren. Allgemeine Arbeitsformen (Zahlenkette, Zeile, Tabelle, Kästchenraster) dürfen als unabhängig entworfene Bausteine verwendet werden. Neue Zahlen, Texte, Auswahl, Reihenfolge und Komposition entwickeln.
 
 ## 2. Zahlenfolgen und Rechenmuster
 

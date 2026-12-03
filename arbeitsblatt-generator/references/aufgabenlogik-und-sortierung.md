@@ -18,7 +18,6 @@ Recherche 09.10.2026. Folgende Grundideen in eigene Aufgaben übertragen, ohne g
 - Offene Aufgaben: mehrere Wege/Antworten bewusst zulassen, Grenzen und Musterlösung kenntlich machen. https://pikas.dzlm.de/unterricht/gute-aufgaben/offene-aufgaben
 - Mathe sicher können: kurze Standortbestimmung, darauf abgestimmte Förderung, später vergleichbarer Nach-Check; Verständnis vor reinem Automatisieren. https://mathe-sicher-koennen.dzlm.de/material-sek/mathe-sicher-koennen-ueber-das-material
 - Universität Wien, Mathematik auf Augenhöhe: stiftbasierte Aufgaben am MS/AHS-Lehrplan; passende Einzelthemen prüfen. https://mmf.univie.ac.at/materialien/mathematik-auf-augenhoehe
-- VERITAS MEHRfach: sprachsensibles Konzept; Wissen/Verstehen und Üben/Anwenden verbinden. https://www.veritas.at/mehrfach
 
 Die folgende Sortierung und Zahlen für Gestaltung/Zeit sind eigene Entwurfsregeln, keine durch diese Quellen normierte Methode.
 

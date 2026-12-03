@@ -18,6 +18,9 @@
 - Bei das/dass Ersatzprobe grammatisch passend prüfen. Natürliche altersgerechte Sätze bilden.
 - Wortschatz/Textlänge/Lesebelastung anpassen. Bei besonderer unbekannter Schreiblineatur nachfragen.
 
+- Bei Lesefragen Textbelege kontrollieren; explizite Textaussage von begründeter Interpretation unterscheiden. Fehlende Lesetexte nicht durch Vermutungen ersetzen.
+- Bei freien Texten vorab Inhaltspunkte und Qualitätskriterien festhalten, Beispielantworten unabhängig dagegen prüfen. Bei Zuordnungen, wörtlicher Rede, Wortarten und Satzumstellungen auch Mehrdeutigkeit, Bedeutung und Satzzeichen prüfen; für Fabeln/Nacherzählungen das spezielle Deutsch-Fachprofil anwenden.
+
 ## Englisch
 
 - Britisches/amerikanisches Englisch entsprechend Vorlage konsistent verwenden. Gültige Varianten nicht als falsch markieren.

@@ -35,3 +35,7 @@ Für jede Familie notieren: Zahlenraum (inklusive Zwischenwerte), Operationen, �
 ## Quellen und Inspiration
 
 Didaktische Prinzipien aus PIKAS (Aufgabenvariationen und mathematische Beziehungen), IQS Österreich (Kompetenzorientierung und Musteraufgaben) und Worksheet Crafter (Aufgabenfamilien, Lösungen, visuelle Strukturen) als Anregung nutzen. Keine urheberrechtlich geschützten Seiten, Logos oder Aufgaben wortgetreu übernehmen. Quellen sind keine automatische Freigabe für österreichischen Unterrichtsstoff.
+
+## Erweiterung VS 4: visuelle Aufgaben und Farbrätsel
+
+Für die allgemeine Methodenwahl `mathe-vs4-methoden.md` verwenden. Für Zeichnungen, räumliche Modelle, Skalen, Daten, Uhren, Bruchteile, Maße, Wahrscheinlichkeit, Kombinatorik und visuelle Knobelaufgaben zusätzlich `mathe-visualisierungen.md` und `druckprofile-und-farbraetsel.md` laden. Die neuen ausführbaren Prüfbausteine `scripts/visual_math_quality_gate.py` und `scripts/druckprofile.py` ergänzen, nicht ersetzen, die bisherigen Rechen- und Divisionsprüfungen. S/W, Grau und Farbe nach Auftrag wählen; bei fehlender Wahl nach Aufgabenlogik, ohne Farbantworten vorwegzunehmen.

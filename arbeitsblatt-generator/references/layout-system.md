@@ -4,9 +4,9 @@ Diese Regeln ergänzen, ersetzen aber nicht `druckdesign-und-grafik.md` und `vor
 
 ## Gestaltungsprinzipien
 
-- A4 Hochformat als Standard, Querformat nur bei sachlichem Bedarf und mit Nutzerabstimmung; Schwarz-Weiß mit mindestens 12 mm Druckrand.
+- A4 Hochformat als Standard, Querformat nur bei sachlichem Bedarf und mit Nutzerabstimmung; Schwarz-Weiß, Graustufen oder Farbe nach `druckprofile-und-farbraetsel.md`, mit mindestens 12 mm Druckrand.
 - Visuelle Hierarchie: Fach/Thema, Name/Datum, kurze Arbeitsanweisung, deutlich nummerierte Aufgaben, zugehöriger Bearbeitungsraum. Einheitliche Abstände und Raster.
-- Komponentenbibliothek: Rechenkästchen, Stellenwertspalten, Antwortlinien, Schreiblineatur, Tabellen, Zahlenstrahl, Geometriefeld, Sachaufgabenblock, kurze Beispielzeile. Nur einsetzen, wenn fachlich passend.
+- Komponentenbibliothek: Rechenkästchen, Stellenwertspalten, Antwortlinien, Schreiblineatur, Tabellen, Zahlenstrahl, Geometriefeld, Sachaufgabenblock, kurze Beispielzeile; für Sprache zusätzlich Lesekasten, Ankreuzfelder, Figurenkarten, Wortnetze, Zuordnungsspalten mit Verbindungsraum, Sprechblasen, Bild-/Stichpunkt-Paare und gegliederte Schreibseite. Nach erkennbarer Bearbeitungsform auswählen, nicht bloß nach Dekoration. Bei mehrseitigen Lernheften Seitenplan, Aufgabenvielfalt und Lernfolge vor dem Rendern prüfen.
 - Jede Aufgabenkomponente ist vollständig: eindeutiger Auftrag, erforderliche Daten, ausreichend Antwortplatz und erkennbare Schreibrichtung.
 - Schreibraum mit längster Musterlösung testen. Rechenwege, Skizze und Antwortsatz bei Bedarf getrennt. Aufgabenblöcke nicht über Seiten umbrechen.
 - Maximal mögliche Aufgabenmenge nie durch unlesbar kleine Schrift oder zu enge Zeilen erzwingen; bei Platzmangel mehr Seiten oder weniger Aufgaben nach Abstimmung.

@@ -2,11 +2,7 @@
 
 ## Anlass, Prioritaet, Geltung
 
-Der reale Fehler im Loesungs-PDF `Loesungen_4x2.pdf` (4. und 8. Seite) war
-nicht das Endergebnis, sondern die **falsche Darstellung**: Zwischenschritte
-wurden als horizontale Teilgleichungen nebeneinander in dieselbe Zeile
-gequetscht. Ein Kind kann dadurch weder die Stellenlage noch das Mitnehmen
-des Rests verfolgen. Dieser Fehler ist ein hartes Freigabehindernis.
+Ein typischer Darstellungsfehler besteht darin, Zwischenrechnungen nebeneinander statt stellenrichtig untereinander auszugeben. Auch ein korrektes Endergebnis reicht dann nicht aus. Fehlende vertikale Rechenschritte sind ein Freigabehindernis.
 
 Bei jeder schriftlichen Division in Mathe-Arbeitsblaettern und insbesondere
 im Loesungs-PDF gilt **ausnahmslos**, sofern die konkrete Schulvorlage
@@ -121,8 +117,5 @@ Bei jedem Generatordurchlauf:
 - Studyflix: `https://studyflix.de/mathematik/schriftlich-dividieren-3138`
 
 Diese Quellen unterstuetzen die vertikale Schreibweise, das Subtrahieren
-und das senkrechte Herunterholen. **Abweichung zum Schulfoto:** Einige
-Webbeispiele fuehren den Endrest zu Dezimalstellen weiter. Auf Leas
-Schulblattern ist dagegen `Rest n` vorgesehen; die schriftliche Rechnung
-endet hier beim ganzzahligen Ergebnis mit Rest. Eine Umwandlung in Dezimalzahl
+und das senkrechte Herunterholen. Einige Webbeispiele fuehren den Endrest zu Dezimalstellen weiter. Bei einer ausdrücklich vereinbarten Ganzzahldivision mit `Rest n` endet die schriftliche Rechnung beim ganzzahligen Ergebnis mit Rest. Eine Umwandlung in Dezimalzahl
 nur auf ausdruecklichen Auftrag.

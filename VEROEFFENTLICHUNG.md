@@ -1,25 +1,9 @@
-# GitHub-Veröffentlichung und Release-Vorlage
+# Veröffentlichung
 
-Projekt: [`zunami/arbeitsblatt-generator-skill`](https://github.com/zunami/arbeitsblatt-generator-skill). Öffentlich; Lizenz MIT im Repository. Eine Veröffentlichung benötigt die ausdrückliche Freigabe des Projektinhabers für **exakte Dateien und vollständigen Text**.
+1. Eigenständigen öffentlichen Dateibaum mit geprüftem Herkunfts- und Rechteinventar bilden; private Quelle, Transportdatei und interne Prüfevidenz außerhalb halten. Jede Datei und jedes Archivmitglied prüfen. Bei unklarer Berechtigung zurückhalten.
+2. Version, Dokumentation, Release-Text und Workflows konsistent aktualisieren. Fachtests, Strukturprüfung und reproduzierbaren Paketbau durchführen.
+3. Exakte Dateipfade, Bytewerte, SHA-256/Git-Blob, Zielrepository, Titel, Beschreibung, beide Release-Assets, Workflow und erlaubte Bereinigung zur ausdrücklichen Freigabe vorlegen. Ein allgemeines Projekt-OK reicht nicht.
+4. Ausschließlich freigegebene Dateien auf `main` übernehmen; CI und vollständige Paketgleichheit verifizieren. Den regulären Release `Version X.Y.Z` mit Tag, `skill.zip` und `SHA256SUMS` nur nach konkreter Freigabe erstellen. Der manuelle Workflow `release.yml` dient ausdrücklich freigegebenen Versionen. Ein eng begrenzter einmaliger Push-Workflow ist nur mit eigener exakter Freigabe zulässig.
+5. Release-Text, Tag, Assets, Prüfsummen, CI und Latest unabhängig kontrollieren; nur den eigenen genehmigten temporären Workflow entfernen. Frühere Releases, Tags und Historie nicht ohne konkrete Freigabe verändern.
 
-## Etablierter Stand
-
-- **Veröffentlichter Release:** [`v0.1.1`](https://github.com/zunami/arbeitsblatt-generator-skill/releases/tag/v0.1.1), GitHub-Titel **`Version 0.1.1`** (regulär, kein Pre-release).
-- **Installationspaket:** `skill.zip` im Release unter **Assets**, dazu `SHA256SUMS`.
-- Änderungen in `CHANGELOG.md`, technischen Regeln in `VERSIONIERUNG.md` und Installationsanleitung in `INSTALLATION.md` nachlesen.
-- Ein historischer einmaliger Workflow hat `v0.1.1` erzeugt; für neue Versionen **ausschließlich den manuellen Workflow** `.github/workflows/release.yml` nach spezifischer Freigabe verwenden.
-
-## Für jede neue Version vorbereiten
-
-1. Versionsnummer `X.Y.Z` konsistent in `VERSION`, `arbeitsblatt-generator/VERSION`, `SKILL.md` und README setzen.
-2. `CHANGELOG.md` aktualisieren und eine vollständige, zur Version passende `RELEASE_NOTES_vX.Y.Z.md` erstellen. Die Version `0.1.1` und ihre Assets unverändert lassen.
-3. `python tools/pruefen.py` und `python tools/paket_bauen.py` durchführen. Das neue Paket, die ZIP-Prüfsumme, Abweichungen und tatsächlich durchgeführte Tests dokumentieren; kein ungeprüftes Fertigversprechen.
-4. **Exakten Releasetitel `Version X.Y.Z` und den gesamten Beschreibungsinhalt**, Zielrepository/Tag und Asset-Hash zur ausdrücklichen Nutzerfreigabe vorlegen. Eine generelle Zustimmung zum Projekt ist keine pauschale Freigabe beliebiger zukünftiger Veröffentlichungstexte.
-5. Nur nach dieser Freigabe auf GitHub im Repository den Workflow **„Release aus geprüfter Fassung“** über **Actions → Run workflow** mit der genauen Versionsnummer starten. Status `prerelease` nur bei ausdrücklichem Wunsch aktivieren.
-6. Nach dem Lauf die Release-Detailseite und die `/releases/latest`-Anzeige für reguläre Releases, die Assets und den tatsächlichen SHA-256-Wert prüfen. Bei Fehlern nicht blind wiederholen.
-
-## Inhalt der Beschreibungen
-
-Eine vollständige Release-Beschreibung erklärt in verständlichem Deutsch: Zweck und Funktionsstand, konkrete Änderungen dieser Version, Installationshinweise, Grenzen der Tests, Versionierungsregeln, Download `skill.zip` sowie die Prüfsumme. Persönliche Details, Schulbuchseiten, identifizierbare Schul-/Kinderangaben und Zugangsdaten gehören nicht in die Veröffentlichung.
-
-**Für die noch nicht veröffentlichte Version `0.1.2`:** Der Entwurf befindet sich in `RELEASE_NOTES_v0.1.2.md`. Er wird erst nach Inhaltsfreigabe veröffentlicht; die Datei im Quellrepository allein ist keine Veröffentlichung als GitHub-Release.
+Der öffentliche Stand ist nicht automatisch der private oder installierte Stand. Technische Tests und ein Lizenzhinweis sind keine juristische Freigabe. Alte Git-Objekte und Kopien können nach Rücknahme weiter bestehen. Bei Rechtezweifeln Veröffentlichungen zurückhalten und fachkundig prüfen lassen.

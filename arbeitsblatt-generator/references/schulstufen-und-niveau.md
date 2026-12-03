@@ -62,4 +62,3 @@ Amtliche Quellen für Stoff: BMB/RIS; österreichisches Pädagogik-Paket für Ko
 - MS: https://www.bmb.gv.at/Themen/schule/schulpraxis/lp/lp_ms.html ; https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007850&Anlage=1 — Mathematik, Kompetenz-/Anwendungsbereiche 1.–4. Klasse.
 - AHS: https://www.bmb.gv.at/Themen/schule/schulpraxis/lp/lp_ahs.html ; https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568&Anlage=1 — ausschließlich Unterstufe, Mathematik 1.–4. Klasse.
 - Kompetenzraster/Lernaufgaben: https://www.paedagogik-paket.at/massnahmen/kompetenzraster.html — Kompetenzen, Voraussetzungen, Erwartungshorizont; aktuelle Downloads beim konkreten Auftrag prüfen.
-- Alles klar! 4, Lehrplan 2023: https://www.veritas.at/alles-klar-4-lehrplan-2023-978-3-7101-6816-1 — differenzierende Angebote, Sachaufgaben und entdeckendes Lernen laut Verlag; Ausgabe der Nutzerfotos separat abgleichen.

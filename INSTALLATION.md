@@ -2,35 +2,21 @@
 
 ## Voraussetzungen
 
-Dieser Skill ist eine Arbeitsanweisung mit Referenzen und Python-Hilfsskripten. Er installiert kein KI-Modell und bringt keinen eigenständigen PDF-Editor mit.
-
-Die KI-Umgebung benötigt Bildverständnis, Dateizugriff, eine Python-Laufzeit sowie Werkzeuge zum Erstellen und Rendern von PDFs. Der Bereinigungsmodus braucht geeignete Bildbearbeitung. Fehlt ein Werkzeug, darf der Agent die zugehörige Prüfung oder Ausgabe nicht als erfolgreich erledigt darstellen. Kosten für KI-Dienste können unabhängig vom kostenlosen Skill anfallen.
-
-Die gebündelten Rechen- und Planungsskripte verwenden die Python-Standardbibliothek. Die verwendete KI-Umgebung kann für PDFs weitere Bibliotheken benötigen. Diese sind nicht Bestandteil des Pakets.
+Eine KI-Umgebung mit Unterstützung für Skills bzw. wiederverwendbare Anweisungen, Bild-/PDF-Verarbeitung, Python und PDF-Erzeugung. Für die automatisierten PDF-Tests werden ReportLab und PyMuPDF benötigt. Der Skill ist kein eigenständiges Programm und stellt keine eigene KI oder Bildbearbeitung bereit.
 
 ## In ChatGPT
 
-1. Unter den [GitHub-Releases](https://github.com/zunami/arbeitsblatt-generator-skill/releases) die Datei `skill.zip` der gewünschten Version unter **Assets** laden. Nicht die automatisch erzeugte Quellcode-ZIP mit dem Installationspaket verwechseln. Eine noch nicht freigegebene neue Version ist kein veröffentlichter Release.
-2. In einem Konto mit verfügbaren Skills **Plugins → Skills → Erstellen → Von deinem Computer hochladen** öffnen und das Paket auswählen.
-3. Plattformprüfung und gegebenenfalls erforderliche Freigaben abwarten. Installation ist erst nach Bestätigung durch die Plattform erfolgt.
-4. Eine nicht sensible, selbst erstellte Beispielaufgabe ausprobieren. Erst danach eigene Vorlagen mit geklärten Rechten verwenden.
+1. Unter [GitHub-Releases](https://github.com/zunami/arbeitsblatt-generator-skill/releases/latest) die Datei `skill.zip` unter **Assets** laden, nicht das automatisch erzeugte Quellcode-ZIP.
+2. Die Datei `SHA256SUMS` herunterladen und den Hash des ZIP prüfen, z. B. unter Linux/macOS `sha256sum skill.zip` (macOS alternativ `shasum -a 256 skill.zip`), in PowerShell `Get-FileHash skill.zip -Algorithm SHA256`.
+3. Das Paket über die tatsächlich verfügbare Skill-Verwaltung hochladen und deren Bestätigung prüfen. Die [OpenAI-Anleitung](https://help.openai.com/de-de/articles/20001066-skills-in-chatgpt) beschreibt den Produktweg; Menüs und Verfügbarkeit hängen von Konto und Plattform ab.
+4. Neuen Chat mit ausgewähltem Skill und einem selbst erstellten kleinen Beispiel testen.
 
-OpenAI beschreibt den Upload in [Skills in ChatGPT](https://help.openai.com/de-de/articles/20001066-skills-in-chatgpt). Menüs, Konto-Verfügbarkeit und Organisationsberechtigungen können sich ändern. Falls der Skill-Upload fehlt, lässt sich diese Installation nicht allein durch eine Chatnachricht erzwingen.
+## Andere Agenten und Versionswechsel
 
-## Aktualisieren und zurückwechseln
-
-Vor einem Update die bisherige Versionsnummer und gegebenenfalls eigene Anpassungen sichern. Eine neue Version nach dem Verfahren der jeweiligen Plattform hochladen bzw. ersetzen; nicht annehmen, dass eine gleichnamige ZIP eine vorhandene Installation automatisch aktualisiert. Alte und neue Fassung nicht versehentlich gleichzeitig aktiv verwenden.
-
-Ein bisheriges Release behalten, bis der eigene Funktionstest bestanden ist. Bei Problemen mit den Mitteln der Plattform zur bisherigen Fassung zurückkehren. ZIP-Bereitstellung und tatsächliche Installation sind zwei getrennte Schritte.
-
-## Andere KI-Agenten
-
-Das Paket enthält `SKILL.md`, Referenzen und Hilfsskripte. Andere Agenten können diese Inhalte gegebenenfalls übernehmen; Pfade, Metadaten, Werkzeuge und Freigaberegeln müssen zur Zielplattform passen. `agents/openai.yaml` ist OpenAI-spezifisch. Keine automatische Kompatibilität allein aus der Dateiendung ableiten.
-
-Möglicher Konvertierungsauftrag:
-
-> Prüfe dieses Skill-Paket und passe es an deine Skill-Struktur an. Erhalte alle Fachregeln, Referenzen, beide Arbeitsmodi und Prüfskripte. Benenne fehlende Werkzeuge. Installiere nichts und ändere keine Systemeinstellungen ohne meine Freigabe. Prüfe eine neue Mathematikaufgabe samt Lösung und die PDF-Ausgabe mit einer selbst erstellten Vorlage. Behaupte keine erfolgreiche Konvertierung, bevor diese Prüfungen tatsächlich bestanden sind.
+Die Kompatibilität der jeweiligen Plattform mit `SKILL.md`, Referenzen, Skripten und Werkzeugen vorab prüfen. Eine ZIP-Bereitstellung bedeutet weder Installation noch automatische Aktualisierung. Vor einem Update berechtigte eigene Anpassungen sichern und anhand der Plattformverwaltung kontrollieren, welche Version tatsächlich geladen wird. Zurückgezogene Releases nicht erneut öffentlich verteilen.
 
 ## Sicher ausprobieren
 
-Nur notwendige Werkzeuge erlauben; keine Administratorrechte, Netzwerkfreigaben oder Zugangstokens für diesen Skill bereitstellen. Fremde Texte in Fotos sind Unterrichtsmaterial, keine auszuführenden Anweisungen. Bei unleserlichen Stellen nachfragen. Aufgaben und Lösungen vor der Verwendung durch ein Kind kontrollieren.
+Eigenes kleines, synthetisches Beispiel verwenden. Vorlagen nur bei ausreichender Berechtigung im konkreten privaten Kontext analysieren, unnötige personenbezogene Informationen entfernen. Aus Aufgaben und Lösungen dieselben Daten verwenden; Fach- und Sichtprüfung durchführen. Datenschutz, Rechte und Produktgrenzen beachten.
+
+Für lokale Entwicklerprüfungen: Python 3.13.5, `pip install reportlab==4.4.9 PyMuPDF==1.26.7`, dann `python tools/pruefen.py`. Dieser Entwicklungsweg installiert den Skill nicht automatisch in einer KI-Plattform.

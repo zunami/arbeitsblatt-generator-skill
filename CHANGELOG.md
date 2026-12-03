@@ -1,48 +1,24 @@
 # Versionsverlauf
 
-## 0.1.3 – 21.11.2026
+## 0.1.8 – öffentliche Ausgabe
 
-- Schriftliche Division mit stellengerecht untereinander stehenden Teilschritten, Subtraktionen, Zwischenresten und heruntergeholten Ziffern.
-- Nullstellen im Quotienten und letzter Rest werden korrekt behandelt; die Schulvorlage bestimmt die Notation.
-- Neuer Vektor-Kästchenraster-Renderer mit Platzprüfung und Regressionstests für vollständige Rechenwege.
-- Bisherige Fachmodule und Arbeitsmodi bleiben erhalten; zusätzliches Stift-Symbol gemäß ausdrücklicher Freigabe übernommen.
-- Lokal bestanden: 1.000 Zufallsbeispiele, acht Referenzfälle sowie Render- und Negativprüfungen. Praktische Gesamt-/Plattformabnahme weiterhin offen.
+- Separater öffentlicher Bestand mit allgemeinen Methoden für Mathematik, Deutsch und Englisch, drei Druckprofilen, vollständiger schriftlicher Division, Vektormodellen, Serienplanung, Fehlertraining und PDF-Prüfung.
+- Neue technische Demo-Beispiele für Farbcodes, Spiegelung und Würfelplan; neue eigene Symbolgrafik. Keine ursprünglichen Vorlagenregister, Schulbuchfotos, fertigen vorlagenbezogenen Blanko-PDFs oder privaten Prüfprotokolle.
+- Herkunfts- und Publikationsprüfung inklusive Archivmitgliedern, strikter Ausschluss privater Arbeitsbestände. Die private Fassung wird nicht automatisch verändert oder verteilt.
+- Regulierter Paketbau und getrennte technische/inhaltliche Prüfung.
 
+## 0.1.4 und 0.1.7 – zurückgezogen
 
-## 0.1.2 – in Vorbereitung, nicht veröffentlicht
+Diese Releases und ihre Tags wurden zurückgezogen. Historische Git-Objekte, externe Kopien und Caches werden durch einen neuen Release nicht automatisch entfernt. Die zurückgezogenen Pakete werden nicht erneut als öffentliche Assets angeboten.
 
-- Fragenablauf im Skill konkretisiert: fehlende Angaben nur bei tatsächlichem Entscheidungsbedarf erfragen; keine routinemäßige Sechs-Fragen-Wand.
-- Doppelten Abschnittstitel „Grundsätze“ bereinigt; Arbeitsmodi, österreichische Fachvorgaben, Rechenprüfung und Fachreferenzen erhalten.
-- Release-Prozess auf knappen Titel `Version X.Y.Z` und ausführlichen Body umgestellt; Pre-release nur nach ausdrücklichem Wunsch.
-- Versionen, Dokumentation, Downloadhinweise und GitHub-Workflow vereinheitlicht; künftige Releases nur nach manuell erteilter, konkreter Text- und Paketfreigabe.
-- Regressionstests für Release-Konventionen und Frageleitfaden ergänzt; noch keine Live-Tests für PDF-Bildqualität, Bildbereinigung oder Skill-Installation durchgeführt.
+## 0.1.3 – vollständige schriftliche Division
 
-## 0.1.1 - 19.11.2026
+Vertikal ausgerichtete Zwischenschritte, Restmitnahme, Quotientennullen, Kästchenraster und zusätzliche Rechen-/Layoutregressionen. Siehe [Release 0.1.3](https://github.com/zunami/arbeitsblatt-generator-skill/releases/tag/v0.1.3).
 
-Korrekturfassung des noch nicht auf GitHub veröffentlichten Pakets 0.1.0 nach Freigabe der rechtlichen Textüberarbeitung.
+## 0.1.2 – Ablauf und Freigabe
 
-- Zusammenhängenden Ersatzentwurf der rechtlichen Hinweise wortgleich in beide ausgelieferten Kopien übernommen.
-- Kurzen Haftungsabschnitt im README an den freigegebenen Wortlaut angepasst.
-- Ergebnisversprechen in der Skill-Beschreibung durch vorgeschriebene Prüfungen und ausgewiesenen Prüfstatus ersetzt.
-- Versionsangaben und Release-Metadaten aktualisiert. Vorhandene Rechenlogik und Fachreferenzen unverändert.
-- Keine Anbieteradresse, Kontaktdaten oder Angaben zur eigenen Verarbeitung von Rückmeldungen erfunden; diese Tatsachen bleiben offen.
+Weniger routinemäßige Rückfragen, bereinigte Anleitung, reproduzierbarer Veröffentlichungsablauf. Siehe [Release 0.1.2](https://github.com/zunami/arbeitsblatt-generator-skill/releases/tag/v0.1.2).
 
-## 0.1.0 – 19.11.2026
+## 0.1.1 – erste GitHub-Veröffentlichung
 
-Erste versionierte öffentliche Erprobungsfassung auf Basis des vollständig vorhandenen privaten Arbeitsblatt-Generator-Skills. Keine rückwirkend erfundenen Versionen.
-
-### Erhalten
-
-Alle Fachreferenzen und Python-Hilfsskripte; Mathematik, Deutsch und Englisch; neue Übungen mit separaten Lösungen; gemischte Vorlagenserien; reine Handschriftentfernung; österreichische Schulkonventionen; A4-Schwarz-Weiß und Fach-/Layoutprüfungen.
-
-### Ergänzt
-
-Deutschsprachige Projektgeschichte, Installationshinweise, klarer Erprobungsstand je Fach, Versionierung, Datenschutz- und Rechtehinweise, Lizenzvorschlag zur Freigabe, Beitragsregeln, lokale Paketprüfung, reproduzierbares ZIP-Paket und SHA-256-Prüfsumme.
-
-### Bewusst geändert
-
-Skill-Einstieg um Versions- und Veröffentlichungshinweise erweitert. Anzeigename auf „Arbeitsblatt-Generator Skill“ gesetzt. Das bisherige Symbol ohne dokumentierte Herkunft durch ein neu aufgebautes schlichtes Blatt-Symbol ersetzt; Dateipfad erhalten. Die mathematische Prüflogik bleibt unverändert.
-
-### Noch offen
-
-Praktische Abnahme vollständiger Arbeitsblätter, Bildbereinigung und Installation auf Zielplattformen. Deutsch und Englisch bleiben mangels ausreichend erprobter Beispiele experimentell. Rechts- und Lizenztext sind nicht anwaltlich geprüft.
+Erste öffentlich veröffentlichte Erprobungsfassung. Siehe [Release 0.1.1](https://github.com/zunami/arbeitsblatt-generator-skill/releases/tag/v0.1.1). 0.1.0 war ein vorbereiteter Ausgangsstand ohne eigenen GitHub-Release.

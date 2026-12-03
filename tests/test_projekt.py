@@ -15,6 +15,7 @@ def load(name,path):
     return module
 logic=load('worksheet_logic',ROOT/'arbeitsblatt-generator/scripts/worksheet_logic.py')
 build=load('paket_bauen',ROOT/'tools/paket_bauen.py')
+validate=load('pruefen',ROOT/'tools/pruefen.py')
 
 def task(ident,topic='addieren',deps=None):
     return {'id':ident,'topic':topic,'stage':0,'family':'zeile',
@@ -86,6 +87,17 @@ class Paketbau(unittest.TestCase):
             folder=Path(d)/'arbeitsblatt-generator';folder.mkdir()
             (folder/'link').symlink_to('nicht_vorhanden')
             with self.assertRaises(ValueError): build.zip_bytes(folder)
+    def test_full_public_zip_exact(self):
+        folder=ROOT/'arbeitsblatt-generator'; payload=build.zip_bytes(folder)
+        self.assertEqual(payload,build.zip_bytes(folder))
+        with zipfile.ZipFile(io.BytesIO(payload)) as z:
+            self.assertEqual(set(z.namelist()),{p.relative_to(ROOT).as_posix() for p in folder.rglob('*') if p.is_file()})
+            for name in z.namelist():
+                self.assertEqual(z.read(name),(ROOT/name).read_bytes())
+                self.assertNotIn(Path(name).name.lower(),validate.FORBIDDEN)
+                self.assertNotIn(Path(name).suffix.lower(),{'.pdf','.jpg','.jpeg','.png','.webp','.zip'})
+    def test_no_public_source_catalog(self):
+        self.assertEqual(validate.validate_structure(),(ROOT/'VERSION').read_text().strip())
 
 class VersionsUndFreigabe(unittest.TestCase):
     def test_lesbarer_release_titel_und_manueler_trigger(self):
@@ -106,7 +118,6 @@ class VersionsUndFreigabe(unittest.TestCase):
         self.assertIn('persist-credentials: false',wf)
     def test_version_ueberall_eindeutig(self):
         version=(ROOT/'VERSION').read_text(encoding='utf-8').strip()
-        self.assertEqual(version,'0.1.3')
         self.assertIn('Version **'+version+'**', (ROOT/'README.md').read_text(encoding='utf-8'))
         self.assertIn('**Paketversion: '+version+'**',(ROOT/'arbeitsblatt-generator/SKILL.md').read_text(encoding='utf-8'))
         self.assertTrue((ROOT/('RELEASE_NOTES_v'+version+'.md')).exists())

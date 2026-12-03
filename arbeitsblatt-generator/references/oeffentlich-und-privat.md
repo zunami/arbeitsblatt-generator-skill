@@ -1,0 +1,38 @@
+# Quellenlernen, Rechte und zwei getrennte Ausgaben
+
+## 1. Lernwissen statt Quellenreproduktion
+
+- Vorlagen sind Quellen, keine freigegebenen Distributionsassets. Vor Verarbeitung und vor jeder Weitergabe jeweils Zweck, Empfängerkreis, Berechtigung und notwendige Inhalte prüfen. Privatgebrauch, Unterricht, Cloud-Verarbeitung und öffentliche Verbreitung sind verschiedene Vorgänge. Bei unklaren Rechten eigene Übungen aus Thema/Lernziel entwickeln; keine eigenmächtige Kopie.
+- Erlernen: allgemeine Kompetenz, mathematische Regel, Lösungsweg, gewünschte Schulnotation, funktionale Bearbeitung (z. B. Zahlenstrahl beschriften, Größen vergleichen), Schwierigkeitsparameter, generische Layoutkomponente, Rechenprüfung. Eigenständig formulieren und komponieren. Keine Schöpfungshöhe oder Lizenzfreiheit aus der Kategorie allein ableiten.
+- Nicht als allgemein verteilbares Skillwissen übernehmen: ganze/nahezu ganze Bücher, wortgetreue oder eng paraphrasierte Aufgabensammlungen, zusammenhängende Auswahl und Reihenfolge, Seiten-/Aufgabennummern-Mappings, identifizierbare Musterfiguren und Layouts, Verlagsmaterial, echte Schülerbeispiele, Bilder, PDF-Originale, eingebettete Dateien oder Metadaten. Zahlenwechsel, Umformulierung, OCR, Übersetzung, Nachzeichnen oder Weglassen eines Logos sind kein Rechte-Nachweis.
+- Bei konkreter privater Übungsserie darf bei ausreichender Berechtigung ein befristetes, zugriffsbeschränktes Aufgabeninventar im Projekt erstellt werden. Nur abstrakte, vom konkreten Werk entkoppelte Erkenntnisse dauerhaft in allgemeine Skills aufnehmen. Vollständigkeit des individuellen Unterrichtsstoffs und allgemeine Veröffentlichung strikt getrennt prüfen. Originalseiten und genaue Abdeckungsmatrizen nicht in den allgemeinen Skill, Beispielcode, Test-Fixtures oder Changelog kopieren.
+- Alte quellennahe Kataloge und eng vorlagenbezogene Assets verbleiben in der gekennzeichneten privaten Arbeitsfassung, solange ihre Nutzung berechtigt ist. Nicht in ein öffentliches Paket verlinken, übernehmen oder als offen lizenzieren. Unklare Rechte bedeuten zurückhalten, nicht bloß anders benennen. Private Archivierung begründet keine pauschale Berechtigung.
+
+## 2. Öffentliche Ausgabe separat herstellen
+
+| Inhalt | Standardentscheidung |
+| --- | --- |
+| Selbst entwickelte generische Rechen-/Prüfalgorithmen, neu entworfene Beispiele | nach Herkunfts- und Inhaltsprüfung zulässig |
+| Allgemeine Fachmethoden, Schulnotation, neutrale Aufgabenfamilien ohne rekonstruierbaren Quellbezug | nach eigenständiger Formulierung/Anordnung und Prüfung zulässig |
+| Drittmaterial/Abhängigkeit | nur bei dokumentierter, für diese konkrete Verbreitung ausreichender Lizenz und erfüllten Bedingungen; keine pauschale MIT-Lizenz |
+| Quellenspezifischer vollständiger Katalog, charakteristisches Layout, Originaltext, Scan, Schülerdaten | grundsätzlich nicht in die öffentliche Ausgabe; ggf. separat mit fachkundig geprüfter ausdrücklicher Berechtigung, nicht im normalen Workflow |
+| Herkunft oder Berechtigung unklar | gesperrt bis geklärt |
+
+- Separaten Staging-Baum und positives Dateimanifest erzeugen. Nicht den privaten Ordner kopieren und nur Bilder entfernen. Für die public-Variante aus eigenen, allgemein einsetzbaren Komponenten unabhängige Aufgabenbeispiele, eine eigene Struktur und neutrale Blankoformate erstellen. Prüfe auch Auswahl/Anordnung, illustrative Details, Datenbanken, Quellennähe und den möglichen Ersatzcharakter für das Buch. Wenn eine Datei zu einem konkreten Werk zurückführt, neu schreiben oder ausschließen.
+- Per Datei (und Archivmitglied) tatsächliche Bytes, Herkunft, Lizenzumfang, Inhalts-/Layoutreview, SHA-256, Git-Blob und Entscheidung erfassen. Nur positive Liste für exakt diese Bytes; nicht geprüfte Dateien blockieren. Private Arbeitsunterlagen/Reviewnachweise nicht hochladen. Für öffentliche GitHub-Aktionen `github-posting-gate` und dessen Rechte-/Public-Export-Gate anwenden. `scripts/publication_scope.py` bietet eine zusätzliche Offline-Sperre; sie ersetzt nicht die inhaltliche/visuelle und rechtliche Prüfung. Die Kennzeichnung `PRIVATE-EDITION.md` in einem privaten Arbeitsbaum blockiert dessen öffentliche Veröffentlichung.
+- Aus dem geprüften Public-Baum reproduzierbares Paket erzeugen, die tatsächlich enthaltenen Mitglieder mit dem Manifest abgleichen, gesamte öffentliche Repository-Dateien/Notes/Assets prüfen. Freigabe auf exakt den neuen öffentlichen Baum, Paket, Text und Workflows binden. Keine Aussage „installierte Fassung enthält N Dateien“, wenn die Zahl das öffentliche Paket meint: „Das veröffentlichte Skill-Paket umfasst N technische Dateien (…); keine Behauptung über Installation.“ PDF-Anzahl und Art getrennt, falls relevant. Keine pauschale Garantie „rechtlich unbedenklich“.
+
+## 3. Bereits veröffentlichte fragliche Inhalte
+
+Weiteren Upload stoppen, Befund und tatsächlichen Umfang dokumentieren. HEAD, Tags, ältere Releases, ZIP-Mitglieder, Source archives, Commit-Historie, Branches, Artefakte/Logs und ggf. Forks/Caches getrennt inventarisieren. Einen aktuellen Commit zu ändern oder eine Datei zu löschen ist keine rückwirkende Entfernung. Bei relevantem Risiko vorläufige Sichtbarkeitsbeschränkung oder Entfernung vorschlagen; externe Aktion nur nach ausdrücklicher, konkreter Zustimmung. Für Historienänderung, Tag-/Asset-Löschung oder Kontakt zu Plattform/Rechteinhabern eigene Freigabe, Folgen, Backup- und Prüfplan einholen. Keine Garantie, dass frühere Kopien verschwinden. Rechtliche Zweifelsfragen fachkundig prüfen lassen.
+
+## 4. Österreichische Orientierung, keine Rechtsfreigabe
+
+§ 6 UrhG schützt eigentümlich schöpferische Zusammenstellungen, § 40f UrhG erfasst ggf. schöpferische Datenbankwerke. Nicht nur Originalbilder und Wortlaut betrachten. Amtliche Ausgangsquellen: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001848&Paragraf=6 und https://www.ris.bka.gv.at/eli/bgbl/1936/111/P40f/NOR12040040 . Bei konkreter Rechtsfrage aktuelle Fassung und weitere einschlägige Regeln prüfen; Rechtsberatung nicht simulieren.
+
+## 5. Pflichtregressionen
+
+Originalscan im ZIP -> gesperrt; vollständiger paraphrasierter Seitenindex ohne Foto -> gesperrt; nur Zahlen ausgetauscht, charakteristische Seite nachgezeichnet -> gesperrt; private Edition enthält public-geeignete Dateien -> trotzdem nicht als Ganzes exportieren; generisches selbst entworfenes Rechenverfahren mit neuer Aufgabe -> Kandidat nach tatsächlicher Prüfung; Quellenhinweise im Bereinigungsmodus -> unverändert; geändertes Byte nach Review -> erneute Prüfung/Freigabe; altes Release nach neuem Commit weiter herunterladbar -> nicht als bereinigt melden. Technische und rechtliche Kontrollen separat protokollieren.
+
+### Zusätzliche technische Sperren
+Private Arbeitsdateien mit einer eindeutigen privaten Quellenmarkierung versehen. Eine private Sperrliste bekannter historischer und aktueller Dateifingerabdrücke außerhalb des öffentlichen Staging-Baums führen; beim Public-Export des Arbeitsblatt-Generators verpflichtend `--denylist` auf diese aktuelle geprüfte Liste anwenden. Auch umbenannte oder in ZIP-Dateien eingebettete identische Altdateien werden dadurch abgewiesen. `PUBLIC-EDITION-DRAFT.md` sperrt die Veröffentlichung eines Entwurfs selbst bei versehentlich ausgefülltem Manifest. Diese Sperren erkennen keine bewusst oder unbewusst neu formulierte Kopie; die unabhängige Rechte-, Quellen-, Inhalts- und Layoutprüfung bleibt zwingend. Entwurfskennzeichnung erst nach abgeschlossener Prüfung aus dem tatsächlich zur Freigabe vorgesehenen Baum entfernen und dessen Prüfsummen neu erzeugen; keine Markierung privater Quellinhalte zur Freigabe umgehen.
