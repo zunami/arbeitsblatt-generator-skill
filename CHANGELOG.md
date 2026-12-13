@@ -1,5 +1,11 @@
 # Versionsverlauf
 
+## 0.1.9 – Grammatiktraining Deutsch
+
+- Eigenständige Übungen zur Adjektivflexion, Fallfrageprobe, Personalpronomen, Satzzeichen und Zeitformen für die 4. Schulstufe; Wortgruppen und vollständige Sätze als unterschiedliche Antwortformen.
+- Begrenzte strukturierte Sprachprüfungen mit acht neuen synthetischen Testfällen; vollständige fachliche und visuelle Prüfung weiterhin verpflichtend.
+- Eindeutigkeit von Grundformen, Satzbezug, zulässigen Varianten und Schreibraum besser absichern. Öffentliche Ausgabe 0.1.8 als unveränderte fachliche Basis; keine privaten Vorlagenregister.
+
 ## 0.1.8 – öffentliche Ausgabe
 
 - Separater öffentlicher Bestand mit allgemeinen Methoden für Mathematik, Deutsch und Englisch, drei Druckprofilen, vollständiger schriftlicher Division, Vektormodellen, Serienplanung, Fehlertraining und PDF-Prüfung.

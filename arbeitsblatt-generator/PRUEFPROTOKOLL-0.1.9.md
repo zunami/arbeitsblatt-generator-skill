@@ -1,0 +1,7 @@
+# Prüfprotokoll – öffentliche Ausgabe 0.1.9
+
+Die öffentlichen Fachfunktionen der Version 0.1.8 bilden die Grundlage. Neu sind ein eigenständiges allgemeines Grammatikprofil und begrenzte Prüfmodelle für explizite Merkmale. Die acht synthetischen Grammatiktests prüfen Artikel-/Adjektivendungen, Stammvarianten, Ablehnung nicht unterstützter Merkmale, Fallfragewörter, Personenkombinationen, Satzzeichen und kontrollierte Zeitformwechsel. Die Projektprüfung führt zusätzlich alle vorhandenen Rechen-, Grafik-, Layout-, Serien- und Publikationsregressionen aus.
+
+Das Modell erkennt keine beliebigen Sätze, beurteilt keine semantische Eindeutigkeit und bewertet keine Schülerantworten. Keine neue empirische Lernwirksamkeitsprüfung, praktische Druckerprobe, Zielplattforminstallation oder vollständige Abnahme neu erzeugter Deutsch-Arbeitsblätter. Jede konkrete Übung verlangt vollständige Sprach- und Layoutprüfung. Die öffentliche Ausgabe enthält keine Fotos, privaten Lernunterlagen oder vorlagenbezogenen Kataloge. Technische Prüfungen sind keine juristische Freigabe.
+
+Lokaler Prüfumfang: 89 Skill-Unit-Tests und 21 Projekt-Unit-Tests erfolgreich, darunter acht neue Grammatiktests und die bestehenden 21 Publikationsgate-Regressionen. Zusätzlich bestanden die eigenständigen Rechengruppen (drei ursprüngliche und drei erweiterte Gruppen) und die schriftliche Division (1.000 Zufallsfälle, acht Referenzfälle, Render- und Negativprüfungen). GitHub-CI und Release-Abgleich sind separat nachzuweisen.

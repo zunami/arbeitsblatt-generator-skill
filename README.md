@@ -1,13 +1,13 @@
 # Arbeitsblatt-Generator Skill
 
-Version **0.1.8** · öffentliche Ausgabe · Erprobungsfassung für Österreich
+Version **0.1.9** · öffentliche Ausgabe · Erprobungsfassung für Österreich
 
 Der Arbeitsblatt-Generator ist ein deutschsprachiger Skill für eine geeignete KI-Umgebung. Er hilft beim Entwerfen neuer A4-Lernübungen und bei deren fachlicher und visueller Kontrolle. Das Projekt ist kein Schulbuch, keine Sammlung fremder Unterrichtsseiten, kein eigenständiges Programm und kein offiziell zugelassenes Lehrmittel.
 
 ## Funktionen
 
 - Mathematik mit Schwerpunkt auf dem österreichischen Schulkontext: Rechenaufgaben, vollständige schriftliche Division, Zahlenraum, Größen, Geometrie, Farb- und Musterrätsel, Zahlenstrahlen, Diagramme, Würfelmodelle und grafische Prüfverfahren.
-- Deutsch und Englisch: allgemeine Lese-, Sprach-, Schreib- und Zuordnungsformen, zum Beispiel Fabeln, Nacherzählungen und wörtliche Rede. Diese Fachbereiche sind noch nicht ausreichend praktisch erprobt.
+- Deutsch und Englisch: allgemeine Lese-, Sprach-, Schreib- und Zuordnungsformen, zum Beispiel Fabeln, Nacherzählungen und wörtliche Rede. Deutsch umfasst zusätzlich Adjektivflexion, Fallfrageproben, Personalpronomen, Satzzeichen und Zeitformwechsel mit begrenzten automatisierten Sprachprüfungen. Diese Fachbereiche sind noch nicht ausreichend praktisch erprobt.
 - Einzelblätter, thematische oder vollständig gemischte Serien, Probeschularbeit, Zeit-/Stoffabdeckung, getrennte Lösungen und gezielte Folgeübungen auf Basis beobachtbarer Fehler.
 - Druckprofile Schwarz-Weiß, Grau und Farbe mit funktionalen Kennungen und eigenständig entworfenen Vektorgrafiken.
 - Textunabhängige Blankoformate nach Bedarf neu erstellen. Bereinigung handschriftlicher Einträge nur bei ausreichender Berechtigung und unveränderten Quellen-/Rechtehinweisen; bei nicht rekonstruierbarem Originaldruck Grenzen melden.

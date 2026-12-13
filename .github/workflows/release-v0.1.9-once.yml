@@ -1,0 +1,86 @@
+name: Einmaliger Release v0.1.9
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-v0.1.9-once.yml'
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: release-publish
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'zunami/arbeitsblatt-generator-skill' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Quellstand laden
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Python einrichten
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13.5'
+      - name: PDF-Abhaengigkeiten installieren
+        run: python -m pip install reportlab==4.4.9 PyMuPDF==1.26.7
+      - name: Freigegebenes Paket reproduzieren und pruefen
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(cat VERSION)" = '0.1.9'
+          test "$(cat arbeitsblatt-generator/VERSION)" = '0.1.9'
+          printf '%s  %s\n' 'fea1f9773334a59397fc490c577f8bf81e100d1d737d44199330f87c4afdfded' skill.zip '67889e1b812c342d145f0d325d3799b4d3850d4cc6f6a53d6512b3b6d856bf0c' RELEASE_NOTES_v0.1.9.md | sha256sum --check
+          python tools/paket_bauen.py
+          cmp --quiet dist/v0.1.9/skill.zip skill.zip
+          (cd dist/v0.1.9 && sha256sum --check SHA256SUMS)
+          printf '%s  %s\n' 'b82f0b5b74fe8b697d888da730f0c5f62e063c8c52193c06922765f8af14f67c' dist/v0.1.9/SHA256SUMS | sha256sum --check
+      - name: Unabhaengige CI fuer genau diesen Commit pruefen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 60); do
+            runs="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/pruefung.yml/runs?head_sha=$GITHUB_SHA&event=push&per_page=100")"
+            if printf '%s' "$runs" | jq -e --arg sha "$GITHUB_SHA" 'any(.workflow_runs[]; .head_sha == $sha and .event == "push" and .status == "completed" and .conclusion == "success")' >/dev/null; then
+              exit 0
+            fi
+            if printf '%s' "$runs" | jq -e --arg sha "$GITHUB_SHA" 'any(.workflow_runs[]; .head_sha == $sha and .event == "push" and .status == "completed" and .conclusion != "success")' >/dev/null; then
+              echo '::error::Unabhaengige CI fehlgeschlagen.'; exit 1
+            fi
+            sleep 10
+          done
+          echo '::error::Unabhaengige CI nicht bestaetigt.'; exit 1
+      - name: Version 0.1.9 regulaer veroeffentlichen
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = 'v0.1.8'
+          if gh release view v0.1.9 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo '::error::Release existiert bereits.'; exit 1
+          fi
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v0.1.9" >/dev/null 2>&1; then
+            echo '::error::Tag existiert bereits.'; exit 1
+          fi
+          gh release create v0.1.9 dist/v0.1.9/skill.zip dist/v0.1.9/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title 'Version 0.1.9' --notes-file RELEASE_NOTES_v0.1.9.md --latest
+          release_json="$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v0.1.9")"
+          printf '%s' "$release_json" | jq -e '
+            .name == "Version 0.1.9" and .draft == false and .prerelease == false and
+            ([.assets[].name] | sort) == ["SHA256SUMS", "skill.zip"] and
+            ([.assets[] | select(.name == "skill.zip") | .digest] | first) == "sha256:fea1f9773334a59397fc490c577f8bf81e100d1d737d44199330f87c4afdfded" and
+            ([.assets[] | select(.name == "SHA256SUMS") | .digest] | first) == "sha256:b82f0b5b74fe8b697d888da730f0c5f62e063c8c52193c06922765f8af14f67c"
+          ' >/dev/null
+          printf '%s' "$release_json" | jq -j .body > release-body-check.md
+          cmp --quiet RELEASE_NOTES_v0.1.9.md release-body-check.md
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v0.1.9" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = 'v0.1.9'

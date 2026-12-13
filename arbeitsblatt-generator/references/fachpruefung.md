@@ -37,3 +37,7 @@ Pro Aufgabe ID, Lösung, tatsächliche Berechnung/Sprachprüfung und Gegenprobe 
 - https://pikas.dzlm.de/ — Forschungsbasierte Mathematikmaterialien und Konzepte. Lernstand vor bloßer Klassenzuordnung beachten; deutsche Lehrplanbezüge nicht als österreichische ausgeben.
 - https://worksheetcrafter.com/de — Eigenständige Materialgestaltungssoftware, kein ChatGPT-Skill. Nur Gestaltungsreferenz; keine Lizenz, Anbindung oder automatischen Zugriff behaupten.
 - Bei aktuellen österreichischen Lehrplanfragen offizielle Bildungsquellen recherchieren. Skill ohne beide Angebote funktionsfähig halten.
+
+## Ergänzendes Grammatikgate
+
+Bei Adjektiven Fall, Geschlecht, Zahl, Artikeltyp, Grundform und Endung prüfen; bei Fallfragen die genaue Zielgruppe und ganze Frage; bei Pronomen Person, Zahl, Bezug und Verb; bei Zeitformen Hilfsverb, Partizip, Infinitiv und Satzklammer; bei Satzzeichen die eindeutige Aussageabsicht. Zulässige Alternativen dokumentieren. `scripts/deutsch_grammatik.py` ist nur ein Hilfsmodell, kein Ersatz für die vollständige Sprachprüfung. Siehe `references/deutsch-vs4-grammatik.md`.
